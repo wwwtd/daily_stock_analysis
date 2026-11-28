@@ -556,7 +556,6 @@ jobs:
           echo "  Slack: $(([ -n "$SLACK_WEBHOOK_URL" ] || ([ -n "$SLACK_BOT_TOKEN" ] && [ -n "$SLACK_CHANNEL_ID" ])) && echo '✅ 已配置' || echo '⚪ 未配置')"
           echo "=========================================="
           echo ""
-          echo  ${{ vars.EMAIL_RECEIVERS || secrets.EMAIL_RECEIVERS }}
           
           # 构建命令行参数
           FORCE_RUN_ARG="--force-run"
